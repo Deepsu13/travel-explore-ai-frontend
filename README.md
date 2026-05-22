@@ -1,16 +1,51 @@
-# React + Vite
+# # Travel Explore AI Frontend 🌍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React frontend for the Travel Explore AI platform.
 
-Currently, two official plugins are available:
+This UI connects with the Spring Boot backend to provide AI travel planning, RAG-based travel recommendations, travel diary management, authentication, and memory uploads.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Home page with travel discovery UI
 
-## Expanding the ESLint configuration
+- Explore countries and destinations
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- AI Trip Planner UI
+
+- RAG-based Travel Planner UI
+
+- Travel Diary and saved memories
+
+- Login and Signup pages
+
+- Password policy helper UI
+
+- Protected diary routes
+
+- Responsive modern travel-themed design
+
+---
+
+## Tech Stack
+
+- React
+
+- Vite
+
+- React Router
+
+- CSS
+
+- REST API integration
+
+---
+
+## Backend Repository
+
+Backend repo:
+
+```text
+
+[https://github.com/Deepsu13/travel-explore-ai](https://github.com/Deepsu13/travel-explore-ai)
