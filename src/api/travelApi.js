@@ -158,14 +158,20 @@ export const getTravelItemById = async (id) => {
   }
 
   export const getDiaryMemoryById = async (id) => {
-    const response = await fetch(`http://localhost:8081/api/diary-memories/${id}`)
+
+    const response = await fetch(
+      `http://localhost:8081/api/diary-memories/${id}`,
+      {
+        headers: getAuthHeaders(),
+      }
+    )
   
     if (!response.ok) {
       throw new Error('Failed to fetch diary memory')
     }
   
     return response.json()
-  }
+}
 
   export const getAllCountries = async () => {
     const response = await fetch('http://localhost:8081/api/countries')
